@@ -5,9 +5,9 @@ Pin numbers and alternate functions are from ST datasheet DS11929, Table 16. Che
 
 All 49 GPIO are accounted for: 33 are used on the board and the other 16 go to the expansion header.
 
-## ADS1299 (EMG front end) on SPI1
+## ADS1298 (EMG front end) on SPI1
 
-| MCU pin | Name | Function | ADS1299 pin |
+| MCU pin | Name | Function | ADS1298 pin |
 |---|---|---|---|
 | 19 | PA4 | GPIO output (chip select) | CS |
 | 20 | PA5 | SPI1_SCK | SCLK |
@@ -18,16 +18,17 @@ All 49 GPIO are accounted for: 33 are used on the board and the other 16 go to t
 | 16 | PA1 | GPIO output | RESET |
 | 15 | PA0 | GPIO output | PWDN |
 
-ADS1299 pins not connected to the MCU:
+ADS1298 pins not connected to the MCU:
 
-| ADS1299 pin | Connection |
+| ADS1298 pin | Connection |
 |---|---|
 | CLKSEL | Tied high to DVDD (internal 2.048 MHz oscillator) |
 | CLK | Test pad |
 | GPIO1 to GPIO4 | Test pads |
-| SRB1, SRB2 | Test pads (not used for differential channels) |
-| BIASOUT | Reference electrode, through a series resistor |
-| BIASINV, BIASREF | Bias amplifier feedback network (see datasheet) |
+| TESTP_PACE_OUT1, TESTN_PACE_OUT2, WCT | Test pads (not used) |
+| DAISY_IN, RESV1 | Tied to DGND |
+| RLDOUT | Reference electrode, through a series resistor |
+| RLDINV, RLDIN, RLDREF | Right-leg drive feedback network (see datasheet) |
 | AVDD, AVDD1 | +2V5_A |
 | AVSS, AVSS1 | −2V5_A |
 | DVDD | +3V3 |

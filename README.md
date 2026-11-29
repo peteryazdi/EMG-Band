@@ -21,11 +21,11 @@ Everything is on a single control board in a housing on the outside of the band.
 </p>
 
 - **Electrodes:** 8 pods with 2 electrodes each (16 total), plus 1 shared reference pad on a lead
-- **EMG front end:** Texas Instruments ADS1299, an 8-channel, 24-bit analog-to-digital converter made for biopotential signals, with built-in programmable gain and a bias drive for the reference electrode
-- **Microcontroller:** STM32WB55RGV6 with a built-in Bluetooth Low Energy radio; reads the ADS1299 over SPI and streams the data over USB or Bluetooth. Pin assignments are in [control-board/firmware/pin_map.md](control-board/firmware/pin_map.md)
+- **EMG front end:** Texas Instruments ADS1298, an 8-channel, 24-bit analog-to-digital converter made for biopotential signals, with built-in programmable gain and a right-leg drive amplifier for the reference electrode
+- **Microcontroller:** STM32WB55RGV6 with a built-in Bluetooth Low Energy radio; reads the ADS1298 over SPI and streams the data over USB or Bluetooth. Pin assignments are in [control-board/firmware/pin_map.md](control-board/firmware/pin_map.md)
 - **Motion sensing:** LSM6DSV16X 6-axis IMU (accelerometer and gyroscope)
 - **Battery management:** BQ24074 charger with power path: on USB the board's circuits are powered first and only the spare current charges the battery, and the board still runs with a flat or missing battery; DW01A and FS8205A battery protection against overcharge, overdischarge and overcurrent; MAX17048 fuel gauge; battery temperature sensing
-- **Power management:** power switch, 3.3 V low-dropout regulator, and an LM27762 low-noise ±2.5 V supply for the ADS1299
+- **Power management:** power switch, 3.3 V low-dropout regulator, and an LM27762 low-noise ±2.5 V supply for the ADS1298
 - **USB-C input:** resettable fuse, surge and ESD protection, 5 V only
 - **User interface:** reset, BOOT0 and user buttons; power, charge and status LEDs
 - **Debug and expansion:** SWD pads, test pads on the main rails and signals, and a 2 × 10 header with the 16 spare MCU pins
@@ -57,16 +57,17 @@ Everything is on a single control board in a housing on the outside of the band.
 | Supply | 1.71 to 3.6 V |
 | Package | VFQFPN68, 8 × 8 mm |
 
-### EMG front end: ADS1299
+### EMG front end: ADS1298
 
 | Specification | Value |
 |---|---|
 | Channels | 8, sampled simultaneously |
 | Resolution | 24-bit delta-sigma |
-| Gain | Programmable, 1 to 24 |
-| Data rate | 250 to 16,000 samples per second |
-| Extras | Bias drive amplifier, lead-off detection, test signals, internal reference and oscillator |
-| Supplies | Analog 4.75 to 5.25 V (here ±2.5 V), digital 1.8 to 3.6 V |
+| Gain | Programmable: 1, 2, 3, 4, 6, 8 or 12 |
+| Data rate | 250 to 32,000 samples per second |
+| Noise | 4 µV peak to peak, input-referred (150 Hz bandwidth, gain 6) |
+| Extras | Right-leg drive amplifier, lead-off detection, test signals, internal reference and oscillator |
+| Supplies | Analog 2.7 to 5.25 V (here ±2.5 V), digital 1.65 to 3.6 V |
 
 ### Power budget (estimate)
 
@@ -74,16 +75,16 @@ Battery at 3.7 V, all 8 channels streaming over Bluetooth:
 
 | Block | Current from the battery |
 |---|---|
-| ADS1299 analog, 8 channels (through the ±2.5 V supply) | ~14.7 mA |
-| ADS1299 digital | ~1.0 mA |
-| MCU running at 64 MHz | ~3.4 mA |
-| Bluetooth radio while streaming | ~4 mA |
+| ADS1298 analog, 8 channels (through the ±2.5 V supply) | ~6.2 mA |
+| ADS1298 digital and right-leg drive | ~0.6 mA |
+| MCU running at 64 MHz | ~5.0 mA |
+| Bluetooth radio while streaming | ~1.3 mA |
 | IMU | ~0.7 mA |
-| LEDs (power and one status) | ~2 mA |
-| Fuel gauge, charger and regulators | ~0.5 mA |
-| **Total** | **~26 mA (about 100 mW)** |
+| LEDs (power and one blinking status) | ~2.5 mA |
+| Fuel gauge, charger, regulators and protection | ~0.4 mA |
+| **Total** | **~17 mA (about 61 mW)** |
 
-The ±2.5 V supply roughly doubles the ADS1299's 7.1 mA analog current at the battery, because the positive side is regulated down and the negative side is made by a charge pump. On a 500 mAh battery that is about 15 to 19 hours of streaming. Over USB the radio is off and the USB peripheral is on, so the total is similar. These numbers come from datasheet typical values and will be replaced with measurements from the real board.
+The ±2.5 V supply doubles the ADS1298's 3.1 mA analog current at the battery, because the positive side is regulated down and the negative side is made by a charge pump. With 30% margin the budget is about 22 mA, so a 500 mAh battery gives about 23 hours of streaming. Over USB the radio is off and the USB peripheral is on, so the total is similar. These numbers come from datasheet typical values and will be replaced with measurements from the real board.
 
 ## Repository layout
 
