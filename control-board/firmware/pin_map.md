@@ -29,8 +29,8 @@ ADS1298 pins not connected to the MCU:
 | DAISY_IN, RESV1 | Tied to DGND |
 | RLDOUT | Reference electrode, through a series resistor |
 | RLDINV, RLDIN, RLDREF | Right-leg drive feedback network (see datasheet) |
-| AVDD, AVDD1 | +2V5_A |
-| AVSS, AVSS1 | −2V5_A |
+| AVDD, AVDD1 | +3V0_A |
+| AVSS, AVSS1 | GND |
 | DVDD | +3V3 |
 | VREFP, VREFN, VCAP1 to VCAP4 | Capacitors as in the datasheet |
 | IN1P to IN8N | Electrode inputs through the input filters |

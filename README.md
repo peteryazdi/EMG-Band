@@ -25,7 +25,7 @@ Everything is on a single control board in a housing on the outside of the band.
 - **Microcontroller:** STM32WB55RGV6 with a built-in Bluetooth Low Energy radio; reads the ADS1298 over SPI and streams the data over USB or Bluetooth. Pin assignments are in [control-board/firmware/pin_map.md](control-board/firmware/pin_map.md)
 - **Motion sensing:** LSM6DSV16X 6-axis IMU (accelerometer and gyroscope)
 - **Battery management:** BQ24074 charger with power path: on USB the board's circuits are powered first and only the spare current charges the battery, and the board still runs with a flat or missing battery; DW01A and FS8205A battery protection against overcharge, overdischarge and overcurrent; MAX17048 fuel gauge; battery temperature sensing
-- **Power management:** power switch, 3.3 V low-dropout regulator, and an LM27762 low-noise ±2.5 V supply for the ADS1298
+- **Power management:** power switch, 3.3 V low-dropout regulator, and a separate low-noise 3.0 V regulator (LP5907) for the ADS1298's analog side
 - **USB-C input:** resettable fuse, surge and ESD protection, 5 V only
 - **User interface:** reset, BOOT0 and user buttons; power, charge and status LEDs
 - **Debug and expansion:** SWD pads, test pads on the main rails and signals, and a 2 × 10 header with the 16 spare MCU pins
@@ -67,7 +67,7 @@ Everything is on a single control board in a housing on the outside of the band.
 | Data rate | 250 to 32,000 samples per second |
 | Noise | 4 µV peak to peak, input-referred (150 Hz bandwidth, gain 6) |
 | Extras | Right-leg drive amplifier, lead-off detection, test signals, internal reference and oscillator |
-| Supplies | Analog 2.7 to 5.25 V (here ±2.5 V), digital 1.65 to 3.6 V |
+| Supplies | Analog 2.7 to 5.25 V (here 3.0 V), digital 1.65 to 3.6 V |
 
 ### Power budget (estimate)
 
@@ -75,26 +75,27 @@ Battery at 3.7 V, all 8 channels streaming over Bluetooth:
 
 | Block | Current from the battery |
 |---|---|
-| ADS1298 analog, 8 channels (through the ±2.5 V supply) | ~6.2 mA |
+| ADS1298 analog, 8 channels | ~2.8 mA |
 | ADS1298 digital and right-leg drive | ~0.6 mA |
 | MCU running at 64 MHz | ~5.0 mA |
 | Bluetooth radio while streaming | ~1.3 mA |
 | IMU | ~0.7 mA |
 | LEDs (power and one blinking status) | ~2.5 mA |
-| Fuel gauge, charger, regulators and protection | ~0.4 mA |
-| **Total** | **~17 mA (about 61 mW)** |
+| Fuel gauge, charger, regulators and protection | ~0.1 mA |
+| **Total** | **~13 mA (about 47 mW)** |
 
-The ±2.5 V supply doubles the ADS1298's 3.1 mA analog current at the battery, because the positive side is regulated down and the negative side is made by a charge pump. With 30% margin the budget is about 22 mA, so a 500 mAh battery gives about 23 hours of streaming. Over USB the radio is off and the USB peripheral is on, so the total is similar. These numbers come from datasheet typical values and will be replaced with measurements from the real board.
+With 30% margin the budget is about 17 mA, so a 500 mAh battery gives about 30 hours of streaming. The full breakdown is in [control-board/power_budget.csv](control-board/power_budget.csv). Over USB the radio is off and the USB peripheral is on, so the total is similar. These numbers come from datasheet typical values and will be replaced with measurements from the real board.
 
 ## Repository layout
 
 ```
-control-board/BOM.csv        Parts list with LCSC codes and prices
-control-board/datasheets/    Datasheets for the parts on this board
-control-board/firmware/      STM32WB55 firmware and pin map
-control-board/pcb/           KiCad project for the control board
-mech/                        Band enclosure CAD
-docs/                        EMG theory guide and block diagrams
+control-board/BOM.csv            Parts list with LCSC codes and prices
+control-board/power_budget.csv   Current and power for each part
+control-board/datasheets/        Datasheets for the parts on this board
+control-board/firmware/          STM32WB55 firmware and pin map
+control-board/pcb/               KiCad project for the control board
+mech/                            Band enclosure CAD
+docs/                            EMG theory guide and block diagrams
 ```
 
 ## Getting the files

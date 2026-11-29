@@ -1,0 +1,28 @@
+Block,Part,Rail,Voltage (V),Current (mA),On time,Avg current (mA),Power (mW),Notes
+EMG circuit,ADS1298 analog,+3V0_A,3,2.75,100%,2.75,8.25,"8 ch, high-res mode"
+EMG circuit,ADS1298 digital,+3V3,3.3,0.5,100%,0.50,1.65,DVDD
+EMG circuit,Reference drive (RLD),+3V0_A,3,0.05,100%,0.05,0.15,Amplifier plus drive into the body
+MCU,"STM32WB55 CPU, 64 MHz",+3V3,3.3,4.95,100%,4.95,16.34,SMPS on. Less if it sleeps between samples
+MCU,"Radio transmit, 0 dBm",+3V3,3.3,5.2,20%,1.04,3.43,About 20% on time to stream 24 kB/s
+MCU,Radio receive,+3V3,3.3,4.5,5%,0.23,0.74,Acknowledgements
+Sensors,LSM6DSV16X,+3V3,3.3,0.65,100%,0.65,2.15,"Accel + gyro, high-performance mode"
+Power,LP5907,VBAT,3.7,0.025,100%,0.03,0.09,Quiescent current
+Power,TLV75533,VBAT,3.7,0.025,100%,0.03,0.09,Quiescent current
+Power,BQ24074,VBAT,3.7,0.0065,100%,0.01,0.02,"On battery, no USB"
+Power,MAX17048,VBAT,3.7,0.023,100%,0.02,0.09,Active mode
+Power,DW01A,VBAT,3.7,0.003,100%,0.00,0.01,Quiescent current
+Debug,Power LED,+3V3,3.3,2,100%,2.00,6.60,Always on
+Debug,Status LEDs,+3V3,3.3,2,25%,0.50,1.65,Blinking
+Total,,,,,,12.75,41.26,
+,,,,,,,,
+Budget,,,,,,,,
+,Wiggle room,30%,,,,,,
+,Budget current (mA),16.6,,,,,,
+,Battery voltage (V),3.7,,,,,,
+,Battery power (mW),61.3,,,,,,
+,Battery capacity (mAh),500,,,,,,
+,Run time (h),30.2,,,,,,
+,Target run time (h),8,,,,,,
+,Battery needed (mAh),133,,,,,,
+,Peak current on +3V3 (mA),19.8,,,,,,
+,Charge current at 0.5C (mA),250,,,,,,
