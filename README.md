@@ -88,10 +88,12 @@ The ±2.5 V supply roughly doubles the ADS1299's 7.1 mA analog current at the ba
 ## Repository layout
 
 ```
-control-board/firmware/   STM32WB55 firmware and pin map
-control-board/pcb/        KiCad project for the control board
-mech/                     Band enclosure CAD
-docs/                     EMG theory guide, datasheets and block diagrams
+control-board/BOM.csv        Parts list with LCSC codes and prices
+control-board/datasheets/    Datasheets for the parts on this board
+control-board/firmware/      STM32WB55 firmware and pin map
+control-board/pcb/           KiCad project for the control board
+mech/                        Band enclosure CAD
+docs/                        EMG theory guide and block diagrams
 ```
 
 ## Getting the files
