@@ -94,7 +94,7 @@ control-board/power_budget.csv   Current and power for each part
 control-board/datasheets/        Datasheets for the parts on this board
 control-board/firmware/          STM32WB55 firmware and pin map
 control-board/pcb/               KiCad project for the control board
-mech/                            Band enclosure CAD
+mech/                            Band layout drawing and enclosure CAD
 docs/                            EMG theory guide and block diagrams
 ```
 
