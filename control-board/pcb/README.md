@@ -7,8 +7,8 @@ KiCad 10 project for the EMG Band control board: 50 × 50 mm, 4 layers, assemble
 ```
 EMG_Band.kicad_pro       KiCad project
 EMG_Band.kicad_sch       Root schematic: one block per sheet, nothing else
+*.kicad_sch              The five schematic sheets below
 EMG_Band.kicad_pcb       Board layout
-sheets/                  The five schematic sheets below
 lib/EMG_Band.kicad_sym   Project symbols
 lib/EMG_Band.pretty/     Project footprints
 lib/3d/                  STEP models
@@ -21,11 +21,11 @@ The sheets follow the circuit blocks in [../BOM.csv](../BOM.csv).
 
 | Sheet | File | Contents |
 |---|---|---|
-| Power | `sheets/power.kicad_sch` | USB-C input, ESD and surge protection, fuse, BQ24074 charger, battery connector and NTC, DW01A and FS8205A protection, MAX17048 fuel gauge, power switch, TLV75533 (+3V3), LP5907 (+3V0_A) |
-| MCU | `sheets/mcu.kicad_sch` | STM32WB55, 32 MHz and 32.768 kHz crystals, SMPS inductors, MLPF-WB55 filter and chip antenna, decoupling, reset and BOOT0 |
-| EMG circuit | `sheets/emg.kicad_sch` | ADS1298, 8 pod connectors and the reference connector, input filters and ESD, right-leg drive network, reference and bypass capacitors |
-| Sensors | `sheets/sensors.kicad_sch` | LSM6DSV16X IMU |
-| Debug | `sheets/debug.kicad_sch` | SWD (Tag-Connect TC2030), buttons, status LEDs, 2 × 10 expansion header, test pads |
+| Power | `power.kicad_sch` | USB-C input, ESD and surge protection, fuse, BQ24074 charger, battery connector and NTC, DW01A and FS8205A protection, MAX17048 fuel gauge, power switch, TLV75533 (+3V3), LP5907 (+3V0_A) |
+| MCU | `mcu.kicad_sch` | STM32WB55, 32 MHz and 32.768 kHz crystals, SMPS inductors, MLPF-WB55 filter and chip antenna, decoupling, reset and BOOT0 |
+| EMG | `emg.kicad_sch` | ADS1298, 8 pod connectors and the reference connector, input filters and ESD, right-leg drive network, reference and bypass capacitors |
+| Sensors | `sensors.kicad_sch` | LSM6DSV16X IMU |
+| Debug | `debug.kicad_sch` | SWD (Tag-Connect TC2030), buttons, status LEDs, 2 × 10 expansion header, test pads |
 
 ## Net names
 
