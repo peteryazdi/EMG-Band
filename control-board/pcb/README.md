@@ -21,7 +21,7 @@ The sheets follow the circuit blocks in [../BOM.csv](../BOM.csv).
 
 | Sheet | File | Contents |
 |---|---|---|
-| Power | `power.kicad_sch` | USB-C input, ESD and surge protection, fuse, BQ24074 charger, battery connector and NTC, DW01A and FS8205A protection, MAX17048 fuel gauge, power switch, TLV75533 (+3V3), LP5907 (+3V0_A) |
+| Power | `power.kicad_sch` | USB-C input, ESD and surge protection, fuse, BQ24074 charger, battery connector and NTC, DW01A and FS8205A protection, MAX17048 fuel gauge, power switch, TLV75533 (+3V3), LP5907 (+3V0) |
 | MCU | `mcu.kicad_sch` | STM32WB55, 32 MHz and 32.768 kHz crystals, SMPS inductors, MLPF-WB55 filter and chip antenna, decoupling, reset and BOOT0 |
 | EMG | `emg.kicad_sch` | ADS1298, 8 pod connectors and the reference connector, input filters and ESD, right-leg drive network, reference and bypass capacitors |
 | Sensors | `sensors.kicad_sch` | LSM6DSV16X IMU |
@@ -37,7 +37,7 @@ Power rails use KiCad power symbols, so they connect on every sheet:
 | VBAT | Battery, after protection | BQ24074 battery pin, fuel gauge |
 | VSYS | BQ24074 output, through the power switch | Both regulators |
 | +3V3 | TLV75533 | MCU, IMU, ADS1298 digital side, LEDs |
-| +3V0_A | LP5907 | ADS1298 analog side only |
+| +3V0 | LP5907 | ADS1298 analog side only |
 | GND | One solid ground plane | Everything |
 
 Signals between sheets use hierarchical labels named by chip and function, for example `ADS_SCLK`, `ADS_DRDY`, `IMU_CS`, `USB_DP`. Which MCU pin each one uses is in [../firmware/pin_map.md](../firmware/pin_map.md).
