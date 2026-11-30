@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2aff48ad-b7b9-44df-bde5-ac2bf62f80f4")
+	(paper "A4")
+	(title_block
+		(title "EMG Band Control Board")
+		(date "2026-11-29")
+		(rev "1")
+		(company "BioTron")
+		(comment 1 "Peter Yazdi")
+	)
+	(lib_symbols)
+)
