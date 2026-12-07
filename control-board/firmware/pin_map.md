@@ -23,12 +23,15 @@ ADS1298 pins not connected to the MCU:
 | ADS1298 pin | Connection |
 |---|---|
 | CLKSEL | Tied high to DVDD (internal 2.048 MHz oscillator) |
-| CLK | Test pad |
-| GPIO1 to GPIO4 | Test pads |
-| TESTP_PACE_OUT1, TESTN_PACE_OUT2, WCT | Test pads (not used) |
+| CLK | Not connected (tri-stated when the internal clock is used) |
+| GPIO1 to GPIO4 | Tied to DGND (unused, as the datasheet says) |
+| TESTP_PACE_OUT1, TESTN_PACE_OUT2 | Tied to AVDD (unused, as the datasheet says) |
+| WCT | 1 nF to AVSS (datasheet Figure 106) |
 | DAISY_IN, RESV1 | Tied to DGND |
-| RLDOUT | Reference electrode, through a series resistor |
-| RLDINV, RLDIN, RLDREF | Right-leg drive feedback network (see datasheet) |
+| RLDOUT | Reference electrode, through a 390 kΩ resistor |
+| RLDINV | 1 MΩ and 1.5 nF in parallel to RLDOUT (datasheet Figure 94) |
+| RLDIN | Tied to AVDD (unused) |
+| RLDREF | Not connected (internal mid-supply reference, set in firmware) |
 | AVDD, AVDD1 | +3V0 |
 | AVSS, AVSS1 | GND |
 | DVDD | +3V3 |

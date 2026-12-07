@@ -96,6 +96,36 @@
 				(justify left top)
 			)
 		)
+		(pin "USB_DM" bidirectional
+			(at 49.53 40.64 90)
+			(uuid "e04807bd-89ad-4fcf-aab1-0fa059351705")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_PGOOD" input
+			(at 51.1493 40.64 90)
+			(uuid "16f1cfbd-079e-46db-8373-ab10ecd7786b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 52.7686 40.64 90)
+			(uuid "a4335b63-9586-4bcf-880c-b84bb771e220")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c"
@@ -140,6 +170,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "ADS_SCLK" input
+			(at 49.53 97.79 90)
+			(uuid "d399b830-7829-4d5f-9dd7-fbb44d5c4bdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS_DIN" input
+			(at 51.1493 97.79 90)
+			(uuid "b6f676ca-8fb8-480c-bb30-577b2618650f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS_CS" input
+			(at 52.7686 97.79 90)
+			(uuid "84b1aa9b-b2d0-48e2-b869-1d07a4363ff8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS_DOUT" output
+			(at 54.3879 97.79 90)
+			(uuid "7a36be58-7fb5-45d3-929d-25ed742cb2d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS_START" input
+			(at 56.0072 97.79 90)
+			(uuid "0441df24-2d1f-4699-a4ee-0f40d92e4c8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS_DRDY" output
+			(at 57.6265 97.79 90)
+			(uuid "d84e635e-8d34-4f76-8f9f-703638d97eab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS_PWDN" input
+			(at 59.2458 97.79 90)
+			(uuid "76128b51-c52b-4422-b206-c5061521ddf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS_RESET" input
+			(at 60.8651 97.79 90)
+			(uuid "c3399378-321c-4d17-82be-0ba19d02b6a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
