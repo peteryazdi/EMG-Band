@@ -1,9 +1,9 @@
 # Control board pin map (draft)
 
 MCU: STM32WB55RGV6, VFQFPN68 package (8 x 8 mm, 0.4 mm pitch), 49 GPIO.
-Pin numbers and alternate functions are from ST datasheet DS11929, Table 16. Check every assignment in STM32CubeMX before the schematic is finalized.
+Pin numbers and alternate functions are from ST datasheet DS11929, Table 16.
 
-All 49 GPIO are accounted for: 33 are used on the board and the other 16 go to the expansion header.
+All 49 GPIO are accounted for: 29 are used on the board, 16 go to the expansion header and 4 are not connected.
 
 ## ADS1298 (EMG front end) on SPI1
 
@@ -56,13 +56,9 @@ ADS1298 pins not connected to the MCU:
 | 6 | PB8 | I2C1_SCL | MAX17048 SCL |
 | 7 | PB9 | I2C1_SDA | MAX17048 SDA |
 | 59 | PC11 | GPIO input, interrupt (EXTI11) | MAX17048 ALRT |
-| 60 | PC12 | GPIO input | BQ24074 CHG (charging status) |
 | 61 | PD0 | GPIO input | BQ24074 PGOOD (USB power present) |
-| 62 | PD1 | GPIO output | BQ24074 EN1 (input current limit) |
-| 40 | PE4 | GPIO output | BQ24074 EN2 (input current limit) |
-| 39 | PB1 | GPIO output | BQ24074 CE (charge enable) |
 
-EN1, EN2 and CE also get pull resistors so the charger starts in a safe default (500 mA input limit, charging enabled) before the MCU boots.
+The charger's settings are fixed in hardware, so it uses no other MCU pins: CE and EN1 are tied to GND and EN2 to VSYS. It always charges at about 250 mA (set by the ISET resistor) with the USB input limited to about 470 mA (set by the ILIM resistor). The MCU reads whether USB power is present from PGOOD and the battery level from the fuel gauge.
 
 ## USB, debug, clocks and radio
 
@@ -90,6 +86,10 @@ EN1, EN2 and CE also get pull resistors so the charger starts in a safe default 
 | 27 | PB2 | GPIO output | STATUS 2 LED |
 
 The POWER LED runs from +3V3 and the CHARGE LED from the BQ24074 CHG pin, so neither uses an MCU pin.
+
+## Not connected
+
+PB1 (39), PE4 (40), PC12 (60) and PD1 (62) have no connection and get no-connect flags.
 
 ## Expansion header (16 spare GPIO)
 

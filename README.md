@@ -20,15 +20,15 @@ Everything is on a single control board in a housing on the outside of the band.
   <img src="docs/images/control-board-topology.png" width="900" alt="Control board topology">
 </p>
 
-- **Electrodes:** 8 pods with 2 electrodes each (16 total), plus 1 shared reference pad on a lead
+- **Electrodes:** 8 pods with 2 electrodes each (16 total), plus 1 shared reference pad on a lead. The band uses disposable Kendall foam solid-gel snap electrodes
 - **EMG front end:** Texas Instruments ADS1298, an 8-channel, 24-bit analog-to-digital converter made for biopotential signals, with built-in programmable gain and a right-leg drive amplifier for the reference electrode
 - **Microcontroller:** STM32WB55RGV6 with a built-in Bluetooth Low Energy radio; reads the ADS1298 over SPI and streams the data over USB or Bluetooth. Pin assignments are in [control-board/firmware/pin_map.md](control-board/firmware/pin_map.md)
 - **Motion sensing:** LSM6DSV16X 6-axis IMU (accelerometer and gyroscope)
-- **Battery management:** BQ24074 charger with power path: on USB the board's circuits are powered first and only the spare current charges the battery, and the board still runs with a flat or missing battery; DW01A and FS8205A battery protection against overcharge, overdischarge and overcurrent; MAX17048 fuel gauge; battery temperature sensing
-- **Power management:** power switch, 3.3 V low-dropout regulator, and a separate low-noise 3.0 V regulator (LP5907) for the ADS1298's analog side
+- **Battery management:** BQ24074 charger with power path: on USB the board's circuits are powered first and only the spare current charges the battery, and the board still runs with a flat or missing battery; charges at about 250 mA with the USB input limited to about 470 mA; DW01A and FS8205A battery protection against overcharge, overdischarge and overcurrent; MAX17048 fuel gauge, which estimates the battery's charge from its voltage alone; an NTC thermistor on the board that pauses charging when it's too hot or cold
+- **Power management:** slide switch that turns the regulators off (the battery still charges with the switch off), TLV75533 3.3 V low-dropout regulator, and a separate low-noise 3.0 V regulator (LP5907) for the ADS1298's analog side
 - **USB-C input:** resettable fuse, surge and ESD protection, 5 V only
 - **User interface:** reset, BOOT0 and user buttons; power, charge and status LEDs
-- **Debug and expansion:** SWD pads, test pads on the main rails and signals, and a 2 × 10 header with the 16 spare MCU pins
+- **Debug and expansion:** Tag-Connect TC2030 footprint for SWD programming (no connector on the board) and a 2 × 10 header with the 16 spare MCU pins
 
 ## Specifications
 
