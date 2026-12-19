@@ -39,6 +39,6 @@ production/              Gerbers, drill files, BOM and placement files for JLCPC
 ## Conventions
 
 - Every part has a Value, a Footprint and an `LCSC` field, with values written like `10 kΩ, 1%` or `4.7 µF, 16 V`. JLC Basic parts where possible.
-- Resistors are 0402; capacitors are 0402 up to 100 nF and 0603 above that.
+- Resistors are 0402; capacitors are 0402 up to 100 nF and 0603 above that. The exceptions are the 4.7 nF C0G input filter capacitors (0603) and the 22 µF tantalum on the ADS1298 VCAP1 pin (3216).
 - Power rails come from power symbols. Signals between sheets use hierarchical labels named by function, for example `ADS_DRDY`, `IMU_CS`, `FG_SDA`. The MCU pin for each one is in [../firmware/pin_map.md](../firmware/pin_map.md).
 - Unused pins get a no-connect flag.

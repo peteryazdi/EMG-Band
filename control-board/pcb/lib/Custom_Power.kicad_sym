@@ -67,10 +67,10 @@
 				(end 5.08 -11.43)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 		)

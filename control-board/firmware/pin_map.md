@@ -1,4 +1,4 @@
-# Control board pin map (draft)
+# Control board pin map
 
 MCU: STM32WB55RGV6, VFQFPN68 package (8 x 8 mm, 0.4 mm pitch), 49 GPIO.
 Pin numbers and alternate functions are from ST datasheet DS11929, Table 16.
@@ -55,8 +55,10 @@ ADS1298 pins not connected to the MCU:
 |---|---|---|---|
 | 6 | PB8 | I2C1_SCL | MAX17048 SCL |
 | 7 | PB9 | I2C1_SDA | MAX17048 SDA |
-| 59 | PC11 | GPIO input, interrupt (EXTI11) | MAX17048 ALRT |
+| 59 | PC11 | GPIO input with internal pull-up, interrupt on falling edge (EXTI11) | MAX17048 ALRT |
 | 61 | PD0 | GPIO input | BQ24074 PGOOD (USB power present) |
+
+SCL and SDA have 4.7 kΩ pull-ups to +3V3 on the board. ALRT is open-drain and active low with no pull-up on the board, so firmware turns on the PC11 internal pull-up.
 
 The charger's settings are fixed in hardware, so it uses no other MCU pins: CE and EN1 are tied to GND and EN2 to VSYS. It always charges at about 250 mA (set by the ISET resistor) with the USB input limited to about 470 mA (set by the ILIM resistor). The MCU reads whether USB power is present from PGOOD and the battery level from the fuel gauge.
 
@@ -75,7 +77,7 @@ The charger's settings are fixed in hardware, so it uses no other MCU pins: CE a
 | 4 | PC15-OSC32_OUT | LSE | 32.768 kHz crystal |
 | 35 | OSC_IN | HSE | 32 MHz crystal |
 | 34 | OSC_OUT | HSE | 32 MHz crystal |
-| 31 | RF1 | Radio | MLPF-WB55-01E3 filter, then antenna |
+| 31 | RF1 | Radio | MLPF-WB55-01E3 filter, pi tuning network, then Johanson 2450AT18A100E chip antenna |
 
 ## User interface
 
@@ -93,7 +95,7 @@ PB1 (39), PE4 (40), PC12 (60) and PD1 (62) have no connection and get no-connect
 
 ## Expansion header (16 spare GPIO)
 
-Proposed: 2 x 10 header at 1.27 mm pitch with the 16 pins below, plus +3V3 and three GND pins.
+A 2 x 10 header at 1.27 mm pitch carries the 16 pins below, plus +3V3 and three GND pins.
 
 | MCU pin | Name | Useful alternate functions |
 |---|---|---|
@@ -116,20 +118,26 @@ Proposed: 2 x 10 header at 1.27 mm pitch with the 16 pins below, plus +3V3 and t
 
 This gives a spare UART (USART1 on PB6/PB7 or PA9/PA10), a spare I2C bus (I2C3 on PB10/PB11 or PC0/PC1), timer outputs for PWM, and six analog inputs.
 
+## Clock and power settings for firmware
+
+- LSE: 32.768 kHz crystal (Epson FC-135, 7 pF load) with 8.2 pF load caps. Its critical gm is about 0.76 µA/V, so set LSEDRV to medium-high (limit 1.70 µA/V); medium-low (0.75) is not enough.
+- HSE: 32 MHz NDK NX2016SA, the crystal ST validated. No external load caps; trim the frequency with XOTUNE.
+- SMPS: 10 µH inductor, so run the SMPS clock at 4 MHz (2.2 µH would need 8 MHz).
+
 ## Power pins
 
 | MCU pin | Name | Connection |
 |---|---|---|
 | 30, 45, 68 | VDD | +3V3 |
 | 1 | VBAT | +3V3 |
-| 14 | VDDA | +3V3 through a ferrite bead |
-| 13 | VREF+ | VDDA |
+| 14 | VDDA | +3V3 |
+| 13 | VREF+ | +3V3 (VREFBUF stays off) |
 | 55 | VDDUSB | +3V3 |
 | 33 | VDDRF | +3V3 |
 | 32 | VSSRF | GND |
 | 44 | VDDSMPS | +3V3 |
-| 43 | VLXSMPS | SMPS inductor |
-| 41 | VFBSMPS | SMPS output (see datasheet) |
+| 43 | VLXSMPS | 10 nH then 10 µH in series to VFBSMPS |
+| 41 | VFBSMPS | SMPS output, 4.7 µF to GND |
 | 42 | VSSSMPS | GND |
-| 36, 37 | AT0, AT1 | Reserved, connect as the datasheet says |
+| 36, 37 | AT0, AT1 | Reserved, left unconnected (datasheet) |
 | Exposed pad | VSS | GND |

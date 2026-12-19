@@ -21,7 +21,7 @@
     )
     (property
       "Footprint"
-      "C318884:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
+      "EMG_Band:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
       (id 2)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)

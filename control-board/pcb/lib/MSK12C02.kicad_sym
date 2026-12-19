@@ -21,7 +21,7 @@
     )
     (property
       "Footprint"
-      "C431540:SW-TH_MSK12C02"
+      "EMG_Band:SW-SMD_MSK12C02"
       (id 2)
       (at 0 -8.89 0)
       (effects (font (size 1.27 1.27) ) hide)

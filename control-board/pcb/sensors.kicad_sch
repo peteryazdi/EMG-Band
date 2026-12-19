@@ -1353,7 +1353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33dddedf-7383-4f22-bcd7-9880707fe12c")
-		(property "Reference" "C40"
+		(property "Reference" "C57"
 			(at 88.646 108.458 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1386,7 +1386,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
 			(at 82.55 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1439,7 +1439,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "C40")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -1457,7 +1457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49860d23-67b0-43a2-99f2-0ea4ffea0d64")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR0110"
 			(at 82.55 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -1517,7 +1517,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "#PWR086")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -1534,7 +1534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a0f0ed9-4b67-4b59-a0d4-b374181ea9fa")
-		(property "Reference" "R27"
+		(property "Reference" "R30"
 			(at 68.58 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1565,7 +1565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25744.pdf"
 			(at 68.58 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1607,7 +1607,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "R27")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -1625,7 +1625,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5040a867-c788-4834-886b-f5e19c68eb78")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR0107"
 			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -1685,7 +1685,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "#PWR083")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -1702,7 +1702,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "872bda37-a7ce-4adb-bb47-4751359d27b5")
-		(property "Reference" "C39"
+		(property "Reference" "C56"
 			(at 50.8 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1735,7 +1735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
 			(at 55.88 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1788,7 +1788,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "C39")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -1806,7 +1806,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8865a03b-b441-43d9-8c8a-b1e3a976b538")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR0112"
 			(at 111.76 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1866,7 +1866,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "#PWR088")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -1884,7 +1884,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "afe4bd14-6e27-450d-9d08-9c0ba69e1e1d")
-		(property "Reference" "U8"
+		(property "Reference" "U9"
 			(at 84.6933 66.675 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1995,7 +1995,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "U8")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -2013,7 +2013,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7da57a8-cc76-4c3d-9ddc-bfa35bce88f4")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR0108"
 			(at 55.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2073,7 +2073,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "#PWR084")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -2091,7 +2091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1edc1b9-8d40-4d4f-902b-e5bcafa384c1")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR0111"
 			(at 91.44 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2151,7 +2151,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "#PWR087")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -2169,7 +2169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efa8d5d9-deb5-4c00-820d-7c6e11345214")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR0109"
 			(at 69.85 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2229,7 +2229,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/cb75b4cf-d4de-450d-9342-06918f64ff75"
-					(reference "#PWR085")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)

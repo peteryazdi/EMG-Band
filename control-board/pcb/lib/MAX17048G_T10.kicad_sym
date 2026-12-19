@@ -21,7 +21,7 @@
     )
     (property
       "Footprint"
-      "C2682616:TDFN-8_L2.0-W2.0-P0.50-BL-EP1.2"
+      "Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
       (id 2)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)

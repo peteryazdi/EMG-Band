@@ -1423,7 +1423,7 @@
 					)
 				)
 			)
-			(property "Footprint" "C318884:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
+			(property "Footprint" "EMG_Band:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2733,7 +2733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "008fb22a-bff6-4353-a9d8-7cd89e986613")
-		(property "Reference" "C41"
+		(property "Reference" "C58"
 			(at 117.602 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2766,7 +2766,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
 			(at 121.92 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2808,7 +2808,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "C41")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -2826,7 +2826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01267880-f9d2-4230-8f98-80ec668bebdb")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR0119"
 			(at 107.95 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2886,7 +2886,97 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR095")
+					(reference "#PWR0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 44.45 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "181fb6be-1689-45b1-a2a3-01143f3e1e42")
+		(property "Reference" "R32"
+			(at 44.45 46.228 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330 Ω, 1%"
+			(at 44.45 48.514 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 44.45 52.578 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25104.pdf"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "90637e78-6e07-43e8-a5a1-c85ea0687ba2")
+		)
+		(pin "1"
+			(uuid "d158ca51-7301-45f9-8886-55a7ba80eb9b")
+		)
+		(instances
+			(project "EMG_Band"
+				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -3022,7 +3112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25f9c832-d7b2-4d24-96bb-578eaec26344")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR0113"
 			(at 38.1 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3082,7 +3172,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR089")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -3099,7 +3189,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2818c78e-36c7-44f9-bfed-dc94943091ae")
-		(property "Reference" "R32"
+		(property "Reference" "R35"
 			(at 151.13 56.388 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3130,7 +3220,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25744.pdf"
 			(at 151.13 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3172,7 +3262,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "R32")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -3410,7 +3500,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3394dc1f-f876-4f2e-8188-b49b209c3f04")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR0118"
 			(at 105.41 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -3470,7 +3560,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR094")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -3488,7 +3578,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "362e8c4d-7224-4612-b585-8d28248221e6")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR0116"
 			(at 62.23 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3548,7 +3638,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR092")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -3668,7 +3758,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5177f98c-0976-4126-a2b8-f18b0739a186")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR0124"
 			(at 189.23 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3728,97 +3818,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR0100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 44.45 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "527e618f-ebfd-4ee1-a620-9b98dc4f38c9")
-		(property "Reference" "R30"
-			(at 44.45 64.008 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1 kΩ, 1%"
-			(at 44.45 66.294 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 44.45 70.358 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 44.45 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 44.45 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "22ac4b4d-11df-4083-b087-79d9c10ef95c")
-		)
-		(pin "1"
-			(uuid "c36a94c5-d07c-4ac5-9151-8fd817c35451")
-		)
-		(instances
-			(project "EMG_Band"
-				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "R30")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -3836,7 +3836,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65bdf8a9-d733-4dd5-923c-52b299dcf73c")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR0115"
 			(at 38.1 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3896,7 +3896,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR091")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -3914,7 +3914,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cdb19a9-be39-4405-995a-f4f1221684b8")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR0121"
 			(at 147.32 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3974,7 +3974,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR097")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -4110,7 +4110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84df4912-57cf-46bd-b6c3-24fae32e53fd")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR0117"
 			(at 81.28 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -4170,7 +4170,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR093")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -4282,7 +4282,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fbb753c-73e0-43dc-b647-173c8357c8ec")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR0120"
 			(at 119.38 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4342,97 +4342,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR096")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 44.45 50.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9453ff81-fa7a-48ae-8fda-fb6364f36375")
-		(property "Reference" "R29"
-			(at 44.45 46.228 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1 kΩ, 1%"
-			(at 44.45 48.514 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 44.45 52.578 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "acabc6c6-a964-4fad-a82f-d8a8c507625e")
-		)
-		(pin "1"
-			(uuid "d991f830-9a76-4c86-8ab4-f983d4d16149")
-		)
-		(instances
-			(project "EMG_Band"
-				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "R29")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -4449,7 +4359,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "995b5018-84cd-4a0e-a7b9-cfee7324f2a4")
-		(property "Reference" "R28"
+		(property "Reference" "R31"
 			(at 44.45 30.988 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4459,7 +4369,7 @@
 				)
 			)
 		)
-		(property "Value" "1 kΩ, 1%"
+		(property "Value" "330 Ω, 1%"
 			(at 44.45 33.274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4480,7 +4390,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25104.pdf"
 			(at 44.45 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4502,7 +4412,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C25104"
 			(at 44.45 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4522,7 +4432,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "R28")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -4540,7 +4450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fd77636-16aa-4b55-a1f8-18279e7f3a85")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0125"
 			(at 204.47 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4600,7 +4510,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR0101")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -4617,7 +4527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a704aa97-9d52-4c97-b751-71915e8f9acf")
-		(property "Reference" "R33"
+		(property "Reference" "R36"
 			(at 187.96 56.388 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4648,7 +4558,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25744.pdf"
 			(at 187.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4690,7 +4600,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "R33")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -4708,7 +4618,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2553bc1-5566-4826-bf42-09a241b79d7e")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR0114"
 			(at 38.1 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4768,7 +4678,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR090")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -4786,7 +4696,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc42bf42-a4a4-47ea-922b-2dab465ed8d8")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0126"
 			(at 204.47 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4846,7 +4756,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR0102")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -4864,7 +4774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2d92ed3-6df2-40dd-bbde-a68bf974c228")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR0123"
 			(at 184.15 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4924,7 +4834,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR099")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -5044,7 +4954,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea5dacfe-bb7b-427b-8c00-d2fabe99a890")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR0122"
 			(at 158.75 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5104,7 +5014,7 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "#PWR098")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -5121,7 +5031,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f15bb63b-cd2f-4724-b04b-e290429c4e71")
-		(property "Reference" "R31"
+		(property "Reference" "R34"
 			(at 111.76 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5152,7 +5062,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25744.pdf"
 			(at 111.76 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5194,7 +5104,97 @@
 		(instances
 			(project "EMG_Band"
 				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
-					(reference "R31")
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 44.45 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6afcdf3-cedd-431b-976d-5aed369920fc")
+		(property "Reference" "R33"
+			(at 44.45 64.008 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330 Ω, 1%"
+			(at 44.45 66.294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 44.45 70.358 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25104.pdf"
+			(at 44.45 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 44.45 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 44.45 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0e7faad9-f647-42c3-87a9-ebbfd25e2700")
+		)
+		(pin "1"
+			(uuid "ed0f62e0-85a4-464d-92d3-674dc245be69")
+		)
+		(instances
+			(project "EMG_Band"
+				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/fadb1543-aba5-4ff2-8013-8ef13763fe7a"
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -5243,7 +5243,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C59981.pdf"
 			(at 96.52 137.16 0)
 			(hide yes)
 			(show_name no)
