@@ -14,7 +14,7 @@ For a short illustrated introduction, including the data rates and where the ele
 
 ## Hardware
 
-Everything is on a single control board in a housing on the outside of the band. The band holds 8 electrode pods, one per channel, each with two electrodes fixed 2 cm apart, so the spacing is the same every time the band goes on. Only the reference pad leaves the band, on a lead to the wrist bone. Firmware sets how many channels are active. The board runs from USB-C or a rechargeable battery, switching between them automatically, and charges the battery whenever USB-C is plugged in. Firmware chooses whether data goes out over USB or Bluetooth Low Energy. The control board is in design.
+Everything is on a single control board in a housing on the outside of the band. The band holds 8 electrode pods, one per channel, each with two electrodes fixed 2 cm apart, so the spacing is the same every time the band goes on. Only the reference pad leaves the band, on a lead to the wrist bone. Firmware sets how many channels are active. The board runs from USB-C or a rechargeable battery, switching between them automatically, and charges the battery whenever USB-C is plugged in. Firmware chooses whether data goes out over USB or Bluetooth Low Energy. The control board schematic is complete, and the PCB layout is in progress.
 
 <p align="center">
   <img src="docs/images/control-board-topology.png" width="900" alt="Control board topology">
