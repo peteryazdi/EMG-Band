@@ -6,5 +6,6 @@
 	(lib (name "MAX17048G_T10") (type "KiCad") (uri "${KIPRJMOD}/lib/MAX17048G_T10.kicad_sym") (options "") (descr ""))
 	(lib (name "MLPF-WB55-01E3") (type "KiCad") (uri "${KIPRJMOD}/lib/MLPF-WB55-01E3.kicad_sym") (options "") (descr ""))
 	(lib (name "MSK12C02") (type "KiCad") (uri "${KIPRJMOD}/lib/MSK12C02.kicad_sym") (options "") (descr ""))
+	(lib (name "TPD4E1B06DCKR") (type "KiCad") (uri "${KIPRJMOD}/lib/TPD4E1B06DCKR.kicad_sym") (options "") (descr ""))
 	(lib (name "TS-1187A-B-A-B") (type "KiCad") (uri "${KIPRJMOD}/lib/TS-1187A-B-A-B.kicad_sym") (options "") (descr ""))
 )

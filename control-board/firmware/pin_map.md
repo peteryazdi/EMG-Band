@@ -18,6 +18,8 @@ All 49 GPIO are accounted for: 29 are used on the board, 16 go to the expansion 
 | 16 | PA1 | GPIO output | RESET |
 | 15 | PA0 | GPIO output | PWDN |
 
+Every signal in this table except START has a test pad on the board (TP7 to TP13).
+
 ADS1298 pins not connected to the MCU:
 
 | ADS1298 pin | Connection |
@@ -77,7 +79,7 @@ The charger's settings are fixed in hardware, so it uses no other MCU pins: CE a
 | 4 | PC15-OSC32_OUT | LSE | 32.768 kHz crystal |
 | 35 | OSC_IN | HSE | 32 MHz crystal |
 | 34 | OSC_OUT | HSE | 32 MHz crystal |
-| 31 | RF1 | Radio | MLPF-WB55-01E3 filter, pi tuning network, then Johanson 2450AT18A100E chip antenna |
+| 31 | RF1 | Radio | MLPF-WB55-01E3 filter, pi tuning network, then Johanson 2450AT18A0100001E chip antenna |
 
 ## User interface
 
@@ -118,11 +120,12 @@ A 2 x 10 header at 1.27 mm pitch carries the 16 pins below, plus +3V3 and three 
 
 This gives a spare UART (USART1 on PB6/PB7 or PA9/PA10), a spare I2C bus (I2C3 on PB10/PB11 or PC0/PC1), timer outputs for PWM, and six analog inputs.
 
-## Clock and power settings for firmware
+## Clock, power and ADS1298 settings for firmware
 
 - LSE: 32.768 kHz crystal (Epson FC-135, 7 pF load) with 8.2 pF load caps. Its critical gm is about 0.76 µA/V, so set LSEDRV to medium-high (limit 1.70 µA/V); medium-low (0.75) is not enough.
 - HSE: 32 MHz NDK NX2016SA, the crystal ST validated. No external load caps; trim the frequency with XOTUNE.
 - SMPS: 10 µH inductor, so run the SMPS clock at 4 MHz (2.2 µH would need 8 MHz).
+- ADS1298: CONFIG1 = 0x84 selects high-resolution mode at 2,000 samples per second (524 Hz bandwidth). CONFIG3 = 0xCC turns on the internal 2.4 V reference and the right-leg drive with its internal mid-supply reference; all three are off after reset.
 
 ## Power pins
 

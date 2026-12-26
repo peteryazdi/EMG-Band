@@ -5040,7 +5040,7 @@
 	)
 	(rectangle
 		(start 173.99 69.85)
-		(end 275.59 107.95)
+		(end 217.17 107.95)
 		(stroke
 			(width 0)
 			(type dash)
@@ -6918,7 +6918,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C209959.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C77131.pdf"
 			(at 88.9 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6940,7 +6940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C209959"
+		(property "LCSC" "C77131"
 			(at 90.17 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -8244,7 +8244,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 190.5 78.74 0)
+		(at 180.34 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8255,7 +8255,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a30d9ae-ad0f-4299-a8bf-7f6569b647aa")
 		(property "Reference" "#PWR038"
-			(at 190.5 82.55 0)
+			(at 180.34 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8266,7 +8266,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 190.5 73.66 0)
+			(at 180.34 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8276,7 +8276,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 78.74 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8287,7 +8287,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 78.74 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8298,7 +8298,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 190.5 78.74 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13744,5 +13744,104 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
+	(symbol
+		(lib_id "Device:R")
+		(at 184.15 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0cc2d815-0e9e-41b8-b117-6479c468a586")
+		(property "Reference" "R37"
+			(at 189.23 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ, 1%"
+			(at 189.23 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 184.15 80.518 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25744.pdf"
+			(at 184.15 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 184.15 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 184.15 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bcd84e9-3298-4e0f-94c9-db065aaed31f")
+		)
+		(pin "2"
+			(uuid "f79f2391-6a99-459f-940e-41941976d42e")
+		)
+		(instances
+			(project "EMG_Band"
+				(path "/3b0c2c3f-de49-443a-a43f-d3ea70cd064c/2ad005cb-803a-4118-bb73-b8f897f15fb3"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 78.74) (xy 190.5 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "094742a9-f00a-47a3-8f6e-8aff0b69ec9e")
+	)
 )

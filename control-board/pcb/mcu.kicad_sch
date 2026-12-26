@@ -3511,6 +3511,12 @@
 		(uuid "61eb2e1e-8a7a-492a-838a-58f972595abf")
 	)
 	(junction
+		(at 31.75 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "649b1925-55d1-443d-a5f7-5bad51bd5b00")
+	)
+	(junction
 		(at 30.48 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3521,12 +3527,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d9e2527-975d-4c01-aa7f-ce6650b3b23d")
-	)
-	(junction
-		(at 27.94 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6e743b12-9f6d-485e-9aa4-44d53a8c95fd")
 	)
 	(junction
 		(at 91.44 45.72)
@@ -3647,7 +3647,7 @@
 		(uuid "99862005-bc12-40a5-a04f-cc5261c60247")
 	)
 	(no_connect
-		(at 33.02 121.92)
+		(at 36.83 123.19)
 		(uuid "b0238f4d-26dd-4893-8c5a-cfc588fed448")
 	)
 	(wire
@@ -4042,6 +4042,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 120.65) (xy 38.1 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63b7ecaa-a910-4956-8601-7ef9b4687dbe")
+	)
+	(wire
+		(pts
 			(xy 41.91 154.94) (xy 60.96 154.94)
 		)
 		(stroke
@@ -4312,7 +4322,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 121.92) (xy 27.94 120.65)
+			(xy 31.75 123.19) (xy 31.75 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4472,16 +4482,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 120.65) (xy 38.1 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2cca533-4897-48e5-8859-0438dcb3b086")
-	)
-	(wire
-		(pts
 			(xy 87.63 45.72) (xy 86.36 45.72)
 		)
 		(stroke
@@ -4599,6 +4599,16 @@
 			(type default)
 		)
 		(uuid "bdc1a965-78d6-41b6-860f-b1ee71bead3b")
+	)
+	(wire
+		(pts
+			(xy 31.75 120.65) (xy 27.94 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c56565ea-4abc-41dc-9cf6-39169cd5a2b6")
 	)
 	(wire
 		(pts
@@ -22011,7 +22021,7 @@
 	)
 	(symbol
 		(lib_id "Device:Antenna_Chip")
-		(at 30.48 124.46 0)
+		(at 34.29 125.73 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -22022,7 +22032,7 @@
 		(dnp no)
 		(uuid "b3caa9b5-ecbe-4cb8-867e-67546b4b9dfc")
 		(property "Reference" "AE1"
-			(at 30.734 128.016 0)
+			(at 34.544 129.286 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22032,8 +22042,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2450AT18A100E"
-			(at 30.734 130.556 0)
+		(property "Value" "2450AT18A0100001E"
+			(at 34.544 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22044,7 +22054,7 @@
 			)
 		)
 		(property "Footprint" "RF_Antenna:Johanson_2450AT18x100"
-			(at 27.94 128.905 0)
+			(at 31.75 130.175 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22054,8 +22064,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C89334.pdf"
-			(at 27.94 128.905 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17430588.pdf"
+			(at 31.75 130.175 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22066,7 +22076,7 @@
 			)
 		)
 		(property "Description" "Ceramic chip antenna with pin for PCB trace"
-			(at 30.48 124.46 0)
+			(at 34.29 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22076,8 +22086,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C89334"
-			(at 30.48 124.46 0)
+		(property "LCSC" "C17430588"
+			(at 34.29 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
